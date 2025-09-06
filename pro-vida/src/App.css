@@ -1,0 +1,94 @@
+
+@font-face {
+  font-family: "Roboto";
+  src: url("./fonts/Roboto-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("./fonts/Roboto-Bold.ttf") format("truetype");
+}
+
+#root {
+    background-color: #fff;
+    color: #000;
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    font-size: 18px;
+}
+
+li {
+    list-style: none;
+    font-weight: bold;
+    color: #565656;
+}
+
+li:hover {
+    color:#202020;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    margin-top: 1.5rem;
+}
+
+.primario {
+    padding: 0px 38px;
+    border-radius: 49px;
+    height: 3rem;
+    background-color: #23c7b6;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+}
+
+#logo {
+    width: 9rem;
+}
+
+.hero {
+  position: relative;
+  background: transparent;
+  padding: 80px;
+  overflow: hidden;
+}
+
+.wave {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: auto;
+  z-index: 0;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.content .resaltado {
+    color: #23c7b6;
+    font-weight: bold;
+}
+
+.content p {
+     font-size: 3rem;
+     color: #5c5c5c;
+}
+
+.description span {
+    color: #5c5c5c;
+}
